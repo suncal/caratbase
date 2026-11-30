@@ -1,0 +1,45 @@
+{
+ "path": "/scrap-gold-calculator/",
+ "title": "Scrap Gold Calculator",
+ "h1": "Scrap Gold Calculator",
+ "description": "Yes, this is the free tool to estimate the value of your scrap gold. Enter the weight and purity, and CaratBase instantly shows the current market value.",
+ "html": "<h1>Scrap Gold Calculator</h1>\n<p>Yes, this is the free tool to estimate the value of your scrap gold. Enter the weight and purity, and CaratBase instantly shows the current market value.</p>\n<h2>How to get a scrap‑gold estimate on CaratBase</h2>\n<ol><li>Open the <b>Scrap Gold Calculator</b> page.</li><li>Select the gold purity (e.g., 10K, 14K, 18K, 24K).</li><li>Enter the weight in grams or ounces.</li><li>Click <b>Calculate</b> – the result appears with the latest gold price and the estimated cash value.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>The calculator is completely free – no account, no hidden fees.</li><li>Results are based on the live gold price model used across CaretBase.</li><li>The tool does not buy or sell jewelry; it only provides an estimate.</li></ul>\n<h2>FAQ</h2>\n<p><b>How accurate is the scrap gold estimate?</b> The value reflects the current spot price of gold multiplied by the purity you entered. It’s an estimate, not a formal appraisal.</p>\n<p><b>Do I need to sign up or provide personal information?</b> No. The calculator works without creating an account or sharing any personal data.</p>\n<p><b>Can I save my calculation for later?</b> Yes. Use the <b>My Vault</b> feature on the site to store the result locally on your device.</p>\n<p><a href=\"/scrap-gold-calculator.html\">Calculate your scrap gold value now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How accurate is the scrap gold estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The value reflects the current spot price of gold multiplied by the purity you entered. It’s an estimate, not a formal appraisal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to sign up or provide personal information?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The calculator works without creating an account or sharing any personal data."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I save my calculation for later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Use the **My Vault** feature on the site to store the result locally on your device."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "scrap gold calculator"
+ ],
+ "updated": "2026-11-30",
+ "draft_id": "de1f3a7095",
+ "source": "seo"
+}
