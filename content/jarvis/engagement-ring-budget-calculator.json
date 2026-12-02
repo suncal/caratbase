@@ -1,0 +1,45 @@
+{
+ "path": "/engagement-ring-budget-calculator/",
+ "title": "Engagement Ring Budget Calculator",
+ "h1": "Engagement Ring Budget Calculator",
+ "description": "Yes, this is the free tool that lets you set a realistic budget for an engagement ring and see how different diamonds, metals and settings affect the",
+ "html": "<h1>Engagement Ring Budget Calculator</h1>\n<p>Yes, this is the free tool that lets you set a realistic budget for an engagement ring and see how different diamonds, metals and settings affect the price. Just enter your numbers and the calculator shows you options instantly.</p>\n<h2>How it works for planning your engagement ring budget</h2>\n<ol><li>Open the <b>Engagement Ring Budget Calculator</b> page.</li><li>Enter the total amount you want to spend.</li><li>Choose the diamond type (natural or lab‑grown) and metal preference.</li><li>The calculator uses current gold prices, diamond price models and gemstone data to break down the cost of the stone, setting and metal.</li><li>Review the suggested combinations and adjust the diamond size or metal to stay within your target.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>The calculator is completely free; no account or payment is required.</li><li>Results are based on CaratBase’s price model, which reflects typical resale values (natural diamonds 25‑40 % of retail, lab‑grown 5‑12 %).</li><li>You can also explore related tools such as the <b>Diamond Size Chart</b>, <b>Gold Calculator</b>, and <b>Ring Size</b> guide at no charge.</li><li>If you need a widget for your own site, the free version includes a “Powered by CaratBase” line; the ad‑free Widget Pro costs $12 per month per domain.</li></ul>\n<h2>FAQ</h2>\n<p><b>Can I get an official appraisal from this calculator?</b> No. The tool provides an estimate based on a price model; it is not a licensed appraisal and does not buy or sell jewelry.</p>\n<p><b>Do I need to create an account to save my results?</b> You can save calculations locally on your device using the <b>My Vault</b> feature; no account is required.</p>\n<p><b>What if I want to compare several diamonds side by side?</b> Use the <b>Compare Diamonds</b> tool, linked from the main menu, to view multiple options together.</p>\n<p><a href=\"/engagement-ring-budget.html\">Start calculating your engagement ring budget</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can I get an official appraisal from this calculator?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The tool provides an estimate based on a price model; it is not a licensed appraisal and does not buy or sell jewelry."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to create an account to save my results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can save calculations locally on your device using the **My Vault** feature; no account is required."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I want to compare several diamonds side by side?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the **Compare Diamonds** tool, linked from the main menu, to view multiple options together."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "engagement ring budget calculator"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "dd189bde11",
+ "source": "seo"
+}
