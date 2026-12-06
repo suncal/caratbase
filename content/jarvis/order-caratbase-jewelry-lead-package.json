@@ -1,0 +1,45 @@
+{
+ "path": "/order-caratbase-jewelry-lead-package/",
+ "title": "Order CaratBase Jewelry Lead Package",
+ "h1": "Order CaratBase Jewelry Lead Package",
+ "description": "You can buy a lead package that delivers inquiries from people looking to sell or appraise jewelry. Choose the package, pay, and the leads arrive in your",
+ "html": "<h1>Order CaratBase Jewelry Lead Package</h1>\n<p>You can buy a lead package that delivers inquiries from people looking to sell or appraise jewelry. Choose the package, pay, and the leads arrive in your inbox.</p>\n<h2>How it works for an independent jeweler in Atlanta</h2>\n<ol><li>Click <b>Buy Leads</b> and pick the number of leads you want.</li><li>Pay the $40 fee for each accepted lead after the first three free leads.</li><li>Receive an email with the seller’s contact info and a brief description of the item.</li><li>Respond to the inquiry and arrange the appraisal or purchase.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>First <b>3 leads</b> are free.</li><li>Each additional accepted lead costs <b>$40</b>.</li><li>Leads are for <b>independent jewelers, estate buyers, and appraisers</b>.</li><li>The offer is currently available for <b>Atlanta</b> only.</li><li>No subscription or ongoing fees beyond the per‑lead charge.</li></ul>\n<h2>FAQ</h2>\n<p><b>How many leads can I buy at once?</b> You can purchase any number; the first three are free and each extra lead is $40 when you accept it.</p>\n<p><b>Do I need an account or a contract?</b> No account is required. After payment the leads are sent to the email address you provide.</p>\n<p><b>What information is included in each lead?</b> Each email contains the seller’s name, phone or email, and a short description of the jewelry they want to sell or have appraised.</p>\n<p><a href=\"/order-caratbase-jewelry-lead-package/\">Proceed to order your lead package</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many leads can I buy at once?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can purchase any number; the first three are free and each extra lead is $40 when you accept it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account or a contract?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No account is required. After payment the leads are sent to the email address you provide."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What information is included in each lead?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each email contains the seller’s name, phone or email, and a short description of the jewelry they want to sell or have appraised."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "order caratbase jewelry lead package"
+ ],
+ "updated": "2026-12-06",
+ "draft_id": "d8669ea714",
+ "source": "seo"
+}
