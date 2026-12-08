@@ -1,0 +1,47 @@
+{
+ "path": "/caratbase-widget-pro-pricing/",
+ "title": "CaratBase Widget Pro Pricing",
+ "h1": "CaratBase Widget Pro Pricing",
+ "description": "Yes, CaratBase offers a Widget Pro plan for $12 / month per domain. It removes the “Powered by CaratBase” attribution and lets you route inquiries",
+ "html": "<h1>CaratBase Widget Pro Pricing</h1>\n<p>Yes, CaratBase offers a Widget Pro plan for $12 / month per domain. It removes the “Powered by CaratBase” attribution and lets you route inquiries directly to your business.</p>\n<h2>How it works for a jeweler’s website</h2>\n<ol><li>Add the Widget Pro code to your site’s pages.</li><li>The widgets (ring sizer, diamond size chart, gold calculator) appear without the attribution line.</li><li>Visitors use the tools; their questions are sent straight to you instead of to CaratBase.</li><li>You keep the lead and can follow up as you wish.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Price:</b> $12 per month for each domain where the widgets are installed.</li><li><b>No attribution:</b> The “Powered by CaratBase” line is removed.</li><li><b>Direct inquiries:</b> All form submissions go to the email or contact method you set.</li><li><b>Custom call‑to‑action:</b> You can add your own branding or promotional text.</li></ul>\n<h2>FAQ</h2>\n<p><b>What’s included in the Widget Pro features list?</b> The plan includes the same free calculators (ring sizer, diamond size chart, gold calculator) but without attribution and with customizable call‑to‑action and direct lead routing.</p>\n<p><b>Can I try Widget Pro before paying?</b> There is no trial period mentioned; the service is billed at $12 / month once you enable it on a domain.</p>\n<p><b>Do I need an account to use Widget Pro?</b> No account is required to use the widgets themselves. The monthly fee is applied per domain you activate the Pro version on.</p>\n<p><a href=\"/widgets.html\">Activate Widget Pro for $12/month</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What’s included in the Widget Pro features list?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The plan includes the same free calculators (ring sizer, diamond size chart, gold calculator) but without attribution and with customizable call‑to‑action and direct lead routing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I try Widget Pro before paying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no trial period mentioned; the service is billed at $12 / month once you enable it on a domain."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account to use Widget Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No account is required to use the widgets themselves. The monthly fee is applied per domain you activate the Pro version on."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "caratbase widget pro pricing",
+  "caratbase widget pro monthly fee",
+  "caratbase widget pro features list"
+ ],
+ "updated": "2026-12-08",
+ "draft_id": "d8bde42282",
+ "source": "seo"
+}
