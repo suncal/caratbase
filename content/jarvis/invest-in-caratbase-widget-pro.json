@@ -1,0 +1,45 @@
+{
+ "path": "/invest-in-caratbase-widget-pro/",
+ "title": "Invest in CaratBase Widget Pro",
+ "h1": "Invest in CaratBase Widget Pro",
+ "description": "Yes, you can add a CaratBase calculator to your website without attribution. For $12 per month you get a clean widget that sends inquiries directly to you.",
+ "html": "<h1>Invest in CaratBase Widget Pro</h1>\n<p>Yes, you can add a CaratBase calculator to your website without attribution. For $12 per month you get a clean widget that sends inquiries directly to you.</p>\n<h2>How it works for a jeweler’s website</h2>\n<ol><li>Choose the widget you need (ring sizer, gold calculator, etc.) on the <b>Widgets</b> page.</li><li>Purchase Widget Pro for $12 /month per domain.</li><li>Install the provided code snippet on your site.</li><li>Visitors use the calculator; their contact request goes straight to you, not to CaratBase.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>No “Powered by CaratBase” line on the widget.</li><li>All inquiries are routed to your email or contact form.</li><li>One‑month subscription is $12 per domain.</li><li>No account creation or hidden fees.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does Widget Pro replace?</b> It replaces the free widget that shows “Powered by CaratBase” with a version that omits the attribution and forwards leads to you.</p>\n<p><b>Can I use the widget on multiple sites?</b> Each domain needs its own $12 /month subscription.</p>\n<p><b>Is there a contract or minimum term?</b> No. You pay month‑to‑month and can cancel at any time.</p>\n<p><a href=\"/widgets.html\">Get Widget Pro for your site</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does Widget Pro replace?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It replaces the free widget that shows “Powered by CaratBase” with a version that omits the attribution and forwards leads to you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the widget on multiple sites?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each domain needs its own $12 /month subscription."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a contract or minimum term?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You pay month‑to‑month and can cancel at any time."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "invest in caratbase widget pro"
+ ],
+ "updated": "2026-12-08",
+ "draft_id": "d4d3ff0622",
+ "source": "seo"
+}
