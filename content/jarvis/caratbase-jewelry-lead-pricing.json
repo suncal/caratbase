@@ -1,0 +1,45 @@
+{
+ "path": "/caratbase-jewelry-lead-pricing/",
+ "title": "CaratBase Jewelry Lead Pricing",
+ "h1": "CaratBase Jewelry Lead Pricing",
+ "description": "You can use CaratBase’s diamond, gold and jewelry calculators at no cost and without creating an account. The only paid option is the Widget Pro upgrade,",
+ "html": "<h1>CaratBase Jewelry Lead Pricing</h1>\n<p>You can use CaratBase’s diamond, gold and jewelry calculators at no cost and without creating an account. The only paid option is the Widget Pro upgrade, which costs $12 per month for each domain you add.</p>\n<h2>Free Tools</h2>\n<ul><li><b>Diamond value calculator</b> – estimates natural or lab‑grown stones.</li><li><b>Gold and metal price lookup</b> – current market rates.</li><li><b>Scrap gold offer check</b> – quick estimate for scrap metal.</li><li><b>Ring‑size guide</b> – 37 sizes in five international systems.</li><li><b>Gemstone reference</b> – data on 21 gem types.</li><li><b>Hallmark lookup</b> – identifies maker’s marks.</li><li><b>Class‑ring value</b> – specific estimate for class rings.</li><li><b>GIA report impact</b> – shows how a GIA report changes value.</li><li><b>Diamond comparison</b> – browse more than 250 reference pages.</li></ul>\n<p>All results come from a price model; the tools are not licensed appraisals and do not involve buying or selling jewelry.</p>\n<h2>Widgets</h2>\n<ul><li><b>Free widgets</b> – ring sizer, diamond size chart, gold calculator. They display a “Powered by CaratBase” line.</li><li><b>Widget Pro</b> – $12 /month per domain. Removes the attribution line, forwards inquiries directly to you, and lets you add a custom call‑to‑action.</li></ul>\n<h2>FAQ</h2>\n<p><b>How much does it cost to use the calculators?</b> $0. No account or subscription is required.</p>\n<p><b>What does Widget Pro cost?</b> $12 per month for each domain where you install the widget.</p>\n<p><b>Can I embed the tools on my own website?</b> Yes. Use the free widgets with attribution, or upgrade to Widget Pro for a clean embed and direct leads.</p>\n<h2>Next Step</h2>\n<p>Add a free widget to your site or try the diamond value calculator now at <b>caratbase.com</b>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much does it cost to use the calculators?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "$0. No account or subscription is required."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does Widget Pro cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "$12 per month for each domain where you install the widget."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I embed the tools on my own website?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Use the free widgets with attribution, or upgrade to Widget Pro for a clean embed and direct leads."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "caratbase jewelry lead pricing"
+ ],
+ "updated": "2026-12-09",
+ "draft_id": "d21faf64b2",
+ "source": "seo"
+}
