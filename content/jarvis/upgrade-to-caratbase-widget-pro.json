@@ -1,0 +1,45 @@
+{
+ "path": "/upgrade-to-caratbase-widget-pro/",
+ "title": "Upgrade to CaratBase Widget Pro",
+ "h1": "Upgrade to CaratBase Widget Pro",
+ "description": "Upgrade to CaratBase Widget Pro for a polished, branded experience on your site. You get a widget without the “Powered by CaratBase” line, custom calls to",
+ "html": "<h1>Upgrade to CaratBase Widget Pro</h1>\n<p>Upgrade to CaratBase Widget Pro for a polished, branded experience on your site. You get a widget without the “Powered by CaratBase” line, custom calls to action, and all the free calculator features.</p>\n<h2>How it works for a jewelry retailer</h2>\n<ol><li>Visit the <b>/upgrade-to-caratbase-widget-pro/</b> page.</li><li>Choose the $12/month plan for your domain.</li><li>Copy the provided code snippet and paste it into your site’s HTML.</li><li>Your visitors now see the diamond, gold, and jewelry calculators with your own branding.</li></ol>\n<h2>What you get / what it costs</h2>\n<ul><li>Monthly fee: <b>$12/month</b> per domain.</li><li>No attribution line.</li><li>Inquiries go directly to you, not to CaratBase.</li><li>Custom call‑to‑action button.</li><li>All free calculator features remain available.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> *Can I use the widget on multiple pages?* Yes. The same code snippet works on any page of your site.</p>\n<p><b>Question?</b> *Do I need an account to use the widget?* No. The widget works without a user account.</p>\n<p><b>Question?</b> *Is there a trial period?* The widget is available immediately after payment; no trial is offered.</p>\n<p><a href=\"https://caratbase.com/upgrade-to-caratbase-widget-pro/\">Get the Widget Pro now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Can I use the widget on multiple pages?* Yes. The same code snippet works on any page of your site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Do I need an account to use the widget?* No. The widget works without a user account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Is there a trial period?* The widget is available immediately after payment; no trial is offered."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "upgrade to caratbase widget pro"
+ ],
+ "updated": "2026-12-11",
+ "draft_id": "d91be8e885",
+ "source": "seo"
+}
