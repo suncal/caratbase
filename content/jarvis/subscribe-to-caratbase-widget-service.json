@@ -1,0 +1,45 @@
+{
+ "path": "/subscribe-to-caratbase-widget-service/",
+ "title": "Subscribe to CaratBase Widget Service",
+ "h1": "Subscribe to CaratBase Widget Service",
+ "description": "Yes, you can add CaratBase calculators to your site. Choose the Widget Pro plan, embed the tools, and remove the “Powered by CaratBase” attribution.",
+ "html": "<h1>Subscribe to CaratBase Widget Service</h1>\n<p>Yes, you can add CaratBase calculators to your site. Choose the Widget Pro plan, embed the tools, and remove the “Powered by CaratBase” attribution.</p>\n<h2>How it works for a jeweler’s website</h2>\n<ol><li>Go to the <b>Widget Pro</b> page and select the $12 /month plan.</li><li>Copy the provided embed code for the calculators you need (ring sizer, gold calculator, diamond size chart, etc.).</li><li>Paste the code into your site’s HTML where you want the tool to appear.</li><li>Visitors use the calculator; inquiries are sent directly to you, not to CaratBase.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Price:</b> $12 per month for each domain.</li><li><b>No attribution:</b> The “Powered by CaratBase” line is removed.</li><li><b>Direct leads:</b> All questions from the widget go straight to the jeweler’s inbox.</li><li><b>Full tool set:</b> Access to any of the free calculators (diamond value, gold price, gemstone lookup, ring‑size conversion, etc.) as embedded widgets.</li></ul>\n<h2>FAQ</h2>\n<p><b>Is there any setup fee?</b> No. The only charge is the monthly $12 subscription per domain.</p>\n<p><b>Do I need an account to use the widgets?</b> No. The widget code works as soon as you add it to your site; no user login is required.</p>\n<p><b>Can I choose which calculators to display?</b> Yes. You can embed any combination of CaratBase tools—ring sizer, gold calculator, diamond size chart, and others—by selecting the corresponding code snippets.</p>\n<p><a href=\"/widgets.html\">Subscribe to CaratBase Widget Service</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is there any setup fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The only charge is the monthly $12 subscription per domain."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account to use the widgets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The widget code works as soon as you add it to your site; no user login is required."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I choose which calculators to display?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can embed any combination of CaratBase tools—ring sizer, gold calculator, diamond size chart, and others—by selecting the corresponding code snippets."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "subscribe to caratbase widget service"
+ ],
+ "updated": "2026-12-11",
+ "draft_id": "df410331ab",
+ "source": "seo"
+}
