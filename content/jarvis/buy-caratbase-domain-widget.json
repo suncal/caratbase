@@ -1,0 +1,45 @@
+{
+ "path": "/buy-caratbase-domain-widget/",
+ "title": "Buy CaratBase Domain Widget",
+ "h1": "Buy CaratBase Domain Widget",
+ "description": "The CaratBase Domain Widget lets you embed our free jewelry calculators on your site. No account, no setup, just a clean, branded widget that drives",
+ "html": "<h1>Buy CaratBase Domain Widget</h1>\n<p>The CaratBase Domain Widget lets you embed our free jewelry calculators on your site. No account, no setup, just a clean, branded widget that drives traffic to your jewelry business.</p>\n<h2>How It Works for Your Site</h2>\n<ol><li>Visit <b>/widgets.html</b> and choose the “Domain Widget” option.</li><li>Enter your domain name and select the style you prefer.</li><li>Copy the single line of code.</li><li>Paste it into your site’s header or footer.</li><li>Visitors see a live calculator that pulls up-to-date prices and values.</li></ol>\n<p>The widget loads instantly, displays “Powered by CaratBase” (unless you upgrade), and sends inquiries directly to you.</p>\n<h2>What You Get / Cost / Limits</h2>\n<ul><li><b>Price</b>: $12 per month per domain.</li><li><b>No attribution</b> when you upgrade.</li><li><b>Custom call‑to‑action</b> button that redirects to your contact page.</li><li><b>No account</b> required on CaratBase.</li><li><b>All calculators</b> included: diamond, gold, jewelry, scrap gold, class ring, etc.</li><li><b>Unlimited visitors</b> to your widget.</li></ul>\n<p>The widget is built on our 250+ reference pages and 37 ring sizes across 5 systems, covering 21 gem types.</p>\n<h2>FAQ</h2>\n<p><b>Question?</b> What happens if I don’t upgrade? <b>Answer:</b> The free widget shows “Powered by CaratBase” and sends inquiries to the default CaratBase email.</p>\n<p><b>Question?</b> Can I use the widget on multiple domains? <b>Answer:</b> Each domain requires a separate $12/month subscription.</p>\n<p><b>Question?</b> Does the widget require any backend integration? <b>Answer:</b> No. Just copy the code snippet into your site’s HTML.</p>\n<p><a href=\"https://caratbase.com/buy-caratbase-domain-widget/\">Get the CaratBase Domain Widget now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "What happens if I don’t upgrade?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** The free widget shows “Powered by CaratBase” and sends inquiries to the default CaratBase email.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Can I use the widget on multiple domains?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** Each domain requires a separate $12/month subscription.  \n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Does the widget require any backend integration?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy caratbase domain widget"
+ ],
+ "updated": "2026-12-13",
+ "draft_id": "d4bfa94486",
+ "source": "seo"
+}
