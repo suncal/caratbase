@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:59:24+00:00",
+  "updated": "2026-12-13T21:22:48+00:00",
   "source": "api.gold-api.com spot, Yahoo Finance futures fallback; converted per gram",
   "perGram": {
     "gold": 119.9679,
