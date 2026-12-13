@@ -1,0 +1,45 @@
+{
+ "path": "/pay-for-caratbase-widget-pro-plan/",
+ "title": "Pay for CaratBase Widget Pro Plan",
+ "h1": "Pay for CaratBase Widget Pro Plan",
+ "description": "Yes, you can upgrade the free CaratBase widgets to the Pro version. The Pro plan removes the “Powered by CaratBase” line and lets inquiries go directly to",
+ "html": "<h1>Pay for CaratBase Widget Pro Plan</h1>\n<p>Yes, you can upgrade the free CaratBase widgets to the Pro version. The Pro plan removes the “Powered by CaratBase” line and lets inquiries go directly to the jeweler.</p>\n<h2>How it works for a jeweler’s website</h2>\n<ol><li>Add the free widget (ring sizer, gold calculator, etc.) to your site.</li><li>Subscribe to Widget Pro for <b>$12/month per domain</b>.</li><li>The widget displays without attribution and forwards visitor questions to you with a custom call‑to‑action.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>No attribution line on any widget.</li><li>Direct lead inquiries to your email or phone.</li><li>Unlimited use on the chosen domain.</li><li>Price: <b>$12 per month</b> for each domain you enable.</li></ul>\n<h2>FAQ</h2>\n<p><b>Will the Pro widget give me an appraisal?</b> No. The tool provides estimates based on CaratBase’s price model; it is not a licensed appraisal and does not buy or sell jewelry.</p>\n<p><b>Do I need an account to use Widget Pro?</b> No. The subscription is tied to the domain, not to a user account.</p>\n<p><b>Can I still use the free widgets on other pages?</b> Yes. Free widgets remain available with the “Powered by CaratBase” line; only the Pro version on the subscribed domain is attribution‑free.</p>\n<p><a href=\"/widgets.html\">Subscribe to Widget Pro</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Will the Pro widget give me an appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The tool provides estimates based on CaratBase’s price model; it is not a licensed appraisal and does not buy or sell jewelry."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account to use Widget Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The subscription is tied to the domain, not to a user account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I still use the free widgets on other pages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Free widgets remain available with the “Powered by CaratBase” line; only the Pro version on the subscribed domain is attribution‑free."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "pay for caratbase widget pro plan"
+ ],
+ "updated": "2026-12-13",
+ "draft_id": "df25425d81",
+ "source": "seo"
+}
