@@ -1,0 +1,47 @@
+{
+ "path": "/caratbase-lead-service-pricing/",
+ "title": "CaratBase Lead Service Pricing",
+ "h1": "CaratBase Lead Service Pricing",
+ "description": "Yes, CaratBase sells leads to independent jewelers and estate buyers. On this page you see the cost per lead and how to start using the service.",
+ "html": "<h1>CaratBase Lead Service Pricing</h1>\n<p>Yes, CaratBase sells leads to independent jewelers and estate buyers. On this page you see the cost per lead and how to start using the service.</p>\n<h2>How a jeweler gets a lead from CaratBase</h2>\n<ol><li>Visit the <b>Lead Service</b> page on CaratBase.</li><li>Sign up for the free lead credits (the first three leads are provided at no charge).</li><li>When a visitor requests a quote, CaratBase delivers the contact to you.</li><li>Accept the lead and pay <b>$40</b> for each accepted lead after the free credits are used.</li></ol>\n<h2>What you receive and the cost structure</h2>\n<ul><li><b>Free credits:</b> the first three leads are free, letting you test the quality.</li><li><b>Pay‑per‑lead:</b> $40 for every lead you accept after the free credits.</li><li>No monthly subscription required for the basic lead service.</li><li>Leads are routed to the jeweler’s email or contact method you specify.</li></ul>\n<h2>FAQ</h2>\n<p><b>How many free leads do I get?</b> You receive three free leads when you first sign up.</p>\n<p><b>What happens after the free leads are used?</b> Each additional accepted lead costs $40.</p>\n<p><b>Is there a contract or monthly fee?</b> No. You only pay per accepted lead; there is no recurring subscription for the basic service.</p>\n<p><a href=\"/\">Start getting leads now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many free leads do I get?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You receive three free leads when you first sign up."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the free leads are used?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each additional accepted lead costs $40."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a contract or monthly fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You only pay per accepted lead; there is no recurring subscription for the basic service."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "caratbase lead service pricing",
+  "caratbase lead generation for independent jewelers",
+  "caratbase lead credits for jewelers"
+ ],
+ "updated": "2026-12-14",
+ "draft_id": "d3f5bb75fd",
+ "source": "seo"
+}
