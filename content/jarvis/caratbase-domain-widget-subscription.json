@@ -1,0 +1,45 @@
+{
+ "path": "/caratbase-domain-widget-subscription/",
+ "title": "CaratBase Domain Widget Subscription",
+ "h1": "CaratBase Domain Widget Subscription",
+ "description": "Yes, you can add CaratBase calculators to your site with a paid widget subscription. The subscription removes the “Powered by CaratBase” attribution and",
+ "html": "<h1>CaratBase Domain Widget Subscription</h1>\n<p>Yes, you can add CaratBase calculators to your site with a paid widget subscription. The subscription removes the “Powered by CaratBase” attribution and routes visitor inquiries straight to you.</p>\n<h2>How it works for a jeweler’s website</h2>\n<ol><li>Choose the calculators you want (ring sizer, diamond size chart, gold calculator, etc.).</li><li>Add the provided embed code to the pages of your domain.</li><li>Pay $12 / month per domain.</li><li>Visitors use the tools on your site; any inquiry is sent to you, not to CaratBase.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>No attribution</b> – the “Powered by CaratBase” line is removed.</li><li><b>Direct leads</b> – all tool‑generated questions go to your email or contact form.</li><li><b>Unlimited use</b> – all free calculators remain fully functional for your visitors.</li><li><b>Price</b> – $12 per month for each domain you enable.</li></ul>\n<h2>FAQ</h2>\n<p><b>What happens to the “Powered by CaratBase” line?</b> It disappears from the widgets once the subscription is active.</p>\n<p><b>Can I use any CaratBase calculator with the subscription?</b> Yes. All free calculators (diamond value, gold price, gemstone lookup, ring‑size chart, etc.) are available without attribution.</p>\n<p><b>Do I need an account or sign‑up on CaratBase?</b> No. The subscription is tied to your domain; you only need to pay the monthly fee and embed the code.</p>\n<p><a href=\"/widgets.html\">Subscribe to CaratBase Widget Pro</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What happens to the “Powered by CaratBase” line?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It disappears from the widgets once the subscription is active."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use any CaratBase calculator with the subscription?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All free calculators (diamond value, gold price, gemstone lookup, ring‑size chart, etc.) are available without attribution."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account or sign‑up on CaratBase?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The subscription is tied to your domain; you only need to pay the monthly fee and embed the code."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "caratbase domain widget subscription"
+ ],
+ "updated": "2026-12-14",
+ "draft_id": "d7a3b7de3a",
+ "source": "seo"
+}
