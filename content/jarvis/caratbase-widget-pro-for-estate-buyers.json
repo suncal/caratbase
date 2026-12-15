@@ -1,0 +1,47 @@
+{
+ "path": "/caratbase-widget-pro-for-estate-buyers/",
+ "title": "CaratBase Widget Pro for Estate Buyers",
+ "h1": "CaratBase Widget Pro for Estate Buyers",
+ "description": "CaratBase gives you a free diamond, gold and jewelry calculator that costs nothing and needs no account. If you want a branded calculator on your",
+ "html": "<h1>CaratBase Widget Pro for Estate Buyers</h1>\n<p>CaratBase gives you a free diamond, gold and jewelry calculator that costs nothing and needs no account. If you want a branded calculator on your estate‑buying site, the Widget Pro plan is $12 per month.</p>\n<h2>How the free calculator works</h2>\n<ul><li>The calculator is free to use on any number of pages.</li><li>It shows resale value for natural diamonds (25‑40 % of retail) and lab‑grown diamonds (5‑12 %).</li><li>Results appear on your site with a “Powered by CaratBase” line.</li></ul>\n<h2>What Widget Pro adds</h2>\n<ul><li>No attribution line.</li><li>Inquiries go straight to your business.</li><li>A custom call‑to‑action button.</li><li>Unlimited use on a single domain.</li><li>$12 per month subscription fee.</li></ul>\n<h2>FAQ</h2>\n<p><b>Is the calculator licensed for resale?</b> No. It is a free estimate tool; CaratBase does not buy or sell jewelry.</p>\n<p><b>Do I need an account to use the calculator?</b> No. The free calculators work without an account, and Widget Pro does not require one either.</p>\n<p><b>Can I use the calculator on multiple pages?</b> Yes, embed the code wherever you need it on your site.</p>\n<h2>Next step</h2>\n<p>Visit the <a href=\"https://caratbase.com/caratbase-widget-pro-for-estate-buyers/\">CaratBase Widget Pro for Estate Buyers</a> page and start your $12 per month subscription.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the calculator licensed for resale?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It is a free estimate tool; CaratBase does not buy or sell jewelry."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account to use the calculator?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The free calculators work without an account, and Widget Pro does not require one either."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the calculator on multiple pages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, embed the code wherever you need it on your site."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "caratbase widget pro for estate buyers",
+  "caratbase widget pro monthly subscription",
+  "caratbase widget pro for jewelry sites"
+ ],
+ "updated": "2026-12-15",
+ "draft_id": "d46b465640",
+ "source": "seo"
+}
