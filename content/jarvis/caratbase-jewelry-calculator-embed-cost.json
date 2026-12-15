@@ -1,0 +1,46 @@
+{
+ "path": "/caratbase-jewelry-calculator-embed-cost/",
+ "title": "CaratBase Jewelry Calculator Embed Cost",
+ "h1": "CaratBase Jewelry Calculator Embed Cost",
+ "description": "CaratBase lets you embed a free, no‑account jewelry calculator on your site. The only cost is for the optional Widget Pro, which removes attribution and",
+ "html": "<h1>CaratBase Jewelry Calculator Embed Cost</h1>\n<p>CaratBase lets you embed a free, no‑account jewelry calculator on your site. The only cost is for the optional Widget Pro, which removes attribution and adds a custom call‑to‑action.</p>\n<h2>How the embed works for a jewelry retailer</h2>\n<ol><li>Visit <b>/widgets.html</b> and choose the “Diamond Size Chart” or “Gold Calculator.”</li><li>Copy the short HTML snippet.</li><li>Paste it into the page where you want the calculator to appear.</li><li>The widget loads instantly, powered by CaratBase, and displays current prices and sizing information.</li></ol>\n<p>No developer work, no server changes, no data storage.</p>\n<h2>What you get / what it costs / limits</h2>\n<ul><li><b>Free core widget</b>: no attribution, no monthly fee.</li><li><b>Widget Pro</b>: $12 / month per domain. Removes the “Powered by CaratBase” line and lets you set a custom call‑to‑action button.</li><li><b>No account required</b>; all calculations run client‑side.</li><li><b>Up to 250+ reference pages</b> behind the scenes for accuracy.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> *Can I use the widget on a mobile site?* Yes. The widget is responsive and works on all screen sizes.</p>\n<p><b>Question?</b> *Do I need to sign up for an account to use the widget?* No. The widget is free and requires no account or login.</p>\n<p><b>Question?</b> *What if I want to remove the attribution line?* Upgrade to Widget Pro for $12 / month and the line disappears.</p>\n<p>Ready to add a jewelry calculator to your site? <a href=\"https://caratbase.com/caratbase-jewelry-calculator-embed-cost/\">Get Widget Pro</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Can I use the widget on a mobile site?* Yes. The widget is responsive and works on all screen sizes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Do I need to sign up for an account to use the widget?* No. The widget is free and requires no account or login."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*What if I want to remove the attribution line?* Upgrade to Widget Pro for $12 / month and the line disappears."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "caratbase jewelry calculator embed cost",
+  "caratbase jewelry lead package purchase"
+ ],
+ "updated": "2026-12-15",
+ "draft_id": "d212cafd7c",
+ "source": "seo"
+}
