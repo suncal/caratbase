@@ -1,0 +1,45 @@
+{
+ "path": "/value-natural-diamond-resale/",
+ "title": "Value Natural Diamond Resale",
+ "h1": "Value Natural Diamond Resale",
+ "description": "You can estimate how much a natural diamond will sell for on the secondary market using CaratBase’s free resale calculator. The tool applies the typical",
+ "html": "<h1>Value Natural Diamond Resale</h1>\n<p>You can estimate how much a natural diamond will sell for on the secondary market using CaratBase’s free resale calculator. The tool applies the typical resale range of 25‑40 % of retail price and shows a quick, browser‑based estimate.</p>\n<h2>How the resale calculator works</h2>\n<ol><li>Open <b><a href=\"/value.html\">Value a Diamond</a></b>.</li><li>Enter the diamond’s carat weight, cut, color and clarity.</li><li>Select “natural” as the diamond type.</li><li>The calculator uses CaratBase’s price model to apply the 25‑40 % resale range and displays the estimated resale value.</li></ol>\n<h2>What you get for $0</h2>\n<ul><li>Free access to the resale calculator—no subscription, no hidden fees.</li><li>Option to save the estimate on your device with <b>My Vault</b> (/vault.html).</li></ul>\n<h2>Other tools you might find useful</h2>\n<ul><li><b>Gold and metal price calculators</b> for scrap gold offers.</li><li><b>Gemstone value tools</b> covering 21 gem types.</li><li><b>Ring size lookup</b> with 37 sizes across 5 measurement systems.</li><li><b>Compare diamonds</b> to see how different characteristics affect value.</li></ul>\n<p>All tools are free and come with a “Powered by CaratBase” line. They are based on a price model, not a licensed appraisal, and CaratBase does not buy or sell jewelry.</p>\n<h2>FAQ</h2>\n<p><b>How accurate is the resale estimate?</b> The estimate reflects the industry‑wide resale range of 25‑40 % for natural diamonds. It provides a realistic ballpark, not a formal appraisal.</p>\n<p><b>Do I need to create an account or share personal information?</b> No. The calculator works without an account and does not retain personal data on CaratBase’s servers.</p>\n<p><b>Can I use the calculator on a mobile device?</b> Yes. The site is responsive and works on phones and tablets.</p>\n<h2>Next step</h2>\n<p>Visit <b><a href=\"/value.html\">Value a Diamond</a></b> now, enter your diamond’s details, and see the estimated resale price instantly.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How accurate is the resale estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The estimate reflects the industry‑wide resale range of 25‑40 % for natural diamonds. It provides a realistic ballpark, not a formal appraisal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to create an account or share personal information?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The calculator works without an account and does not retain personal data on CaratBase’s servers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the calculator on a mobile device?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The site is responsive and works on phones and tablets."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "value natural diamond resale"
+ ],
+ "updated": "2026-12-16",
+ "draft_id": "d865eaac1c",
+ "source": "seo"
+}
