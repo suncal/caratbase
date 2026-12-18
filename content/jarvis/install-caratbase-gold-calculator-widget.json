@@ -1,0 +1,46 @@
+{
+ "path": "/install-caratbase-gold-calculator-widget/",
+ "title": "Install CaratBase Gold Calculator Widget",
+ "h1": "Install CaratBase Gold Calculator Widget",
+ "description": "Add a free, accurate gold calculator to your site. You can embed it with a single line of code and start getting visitors’ estimates instantly.",
+ "html": "<h1>Install CaratBase Gold Calculator Widget</h1>\n<p>Add a free, accurate gold calculator to your site. You can embed it with a single line of code and start getting visitors’ estimates instantly.</p>\n<h2>How it works for a jewelry retailer</h2>\n<ol><li>Go to the <b>/widgets.html</b> page and copy the embed code.</li><li>Paste the code into the HTML of your product page or landing page.</li><li>The widget loads automatically and displays current gold prices and a calculator.</li><li>Visitors can enter weight and see the value in real time.</li><li>No account or registration is required on your side.</li></ol>\n<h2>What you get / what it costs</h2>\n<ul><li>Free to use on your site – no hidden fees.</li><li>No attribution line when you upgrade to <b>Widget Pro</b>.</li><li>Widget Pro costs <b>$12/month per domain</b>.</li><li>Pro gives you a custom call‑to‑action button and removes the “Powered by CaratBase” line.</li><li>The widget is powered by CaratBase’s price model; it does not buy or sell jewelry.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> *Do I need to create an account to embed the widget?* Answer: No. Just copy the code from /widgets.html and paste it into your site.</p>\n<p><b>Question?</b> *Can I use the widget on multiple pages?* Answer: Yes. The same embed code works on any page of your domain.</p>\n<p><b>Question?</b> *What happens if I want a custom call‑to‑action?* Answer: Upgrade to Widget Pro for $12/month and choose your own button text and link.</p>\n<p><a href=\"https://caratbase.com/install-caratbase-gold-calculator-widget/\">Install the Gold Calculator Widget now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Do I need to create an account to embed the widget?* Answer: No. Just copy the code from /widgets.html and paste it into your site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Can I use the widget on multiple pages?* Answer: Yes. The same embed code works on any page of your domain."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*What happens if I want a custom call‑to‑action?* Answer: Upgrade to Widget Pro for $12/month and choose your own button text and link."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "install caratbase gold calculator widget",
+  "install caratbase scrap gold checker"
+ ],
+ "updated": "2026-12-18",
+ "draft_id": "d35b939e7c",
+ "source": "seo"
+}
