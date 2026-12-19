@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-18T12:33:14+00:00",
+  "updated": "2026-12-19T11:55:15+00:00",
   "source": "api.gold-api.com spot, Yahoo Finance futures fallback; converted per gram",
   "perGram": {
+    "gold": 117.5994,
+    "silver": 1.3795,
+    "platinum": 42.6431,
+    "palladium": 29.7234
+  },
+  "prevPerGram": {
     "gold": 117.4798,
     "silver": 1.3696,
     "platinum": 42.095,
     "palladium": 29.1045
-  },
-  "prevPerGram": {
-    "gold": 118.4196,
-    "silver": 1.3997,
-    "platinum": 42.711,
-    "palladium": 29.4019
   }
 }
