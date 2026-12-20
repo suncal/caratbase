@@ -1,0 +1,45 @@
+{
+ "path": "/get-caratbase-hallmark-lookup-service/",
+ "title": "Get CaratBase Hallmark Lookup Service",
+ "h1": "Get CaratBase Hallmark Lookup Service",
+ "description": "You can find the hallmark of any jewelry piece quickly and free. On this page you’ll learn how to use CaratBase’s hallmark lookup tool and what you’ll get.",
+ "html": "<h1>Get CaratBase Hallmark Lookup Service</h1>\n<p>You can find the hallmark of any jewelry piece quickly and free. On this page you’ll learn how to use CaratBase’s hallmark lookup tool and what you’ll get.</p>\n<h2>How the hallmark lookup works for a jewelry piece</h2>\n<ol><li>Open the hallmark lookup page.</li><li>Enter the hallmark code or the jeweler’s name.</li><li>Click “Lookup.”</li><li>The tool shows the maker, year, and metal type.</li><li>If you want more details, click the link to the full report on the same page.</li></ol>\n<p>The process takes less than a minute and requires no account.</p>\n<h2>What you get / what it costs</h2>\n<ul><li>Free access to the hallmark lookup tool.</li><li>Immediate results with maker, year, and metal type.</li><li>No subscription or hidden fees.</li><li>All data comes from CaratBase’s 250+ reference pages.</li></ul>\n<h2>FAQ</h2>\n<p><b>Is the hallmark lookup tool accurate?</b> Yes. It pulls from CaratBase’s extensive reference database, which covers 250+ pages of hallmark information.</p>\n<p><b>Can I use the tool on a mobile device?</b> Absolutely. The lookup page is mobile‑friendly and works on any browser.</p>\n<p><b>Does the hallmark lookup give me a price estimate?</b> No. It only provides hallmark details. For pricing, use the free diamond or gold calculators on the site.</p>\n<p>Ready to find out who made your jewelry? <a href=\"https://caratbase.com/get-caratbase-hallmark-lookup-service/\">Get the hallmark lookup tool now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the hallmark lookup tool accurate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It pulls from CaratBase’s extensive reference database, which covers 250+ pages of hallmark information."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the tool on a mobile device?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Absolutely. The lookup page is mobile‑friendly and works on any browser."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the hallmark lookup give me a price estimate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It only provides hallmark details. For pricing, use the free diamond or gold calculators on the site."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "get caratbase hallmark lookup service"
+ ],
+ "updated": "2026-12-20",
+ "draft_id": "d50278cbb3",
+ "source": "seo"
+}
