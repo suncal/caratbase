@@ -1,0 +1,45 @@
+{
+ "path": "/how-much-is-my-diamond-worth/",
+ "title": "How Much Is My Diamond Worth?",
+ "h1": "How Much Is My Diamond Worth?",
+ "description": "You can get a resale‑value estimate for your diamond using CaratBase’s free calculator. The estimate reflects roughly 25‑40 % of retail for natural",
+ "html": "<h1>How Much Is My Diamond Worth?</h1>\n<p>You can get a resale‑value estimate for your diamond using CaratBase’s free calculator. The estimate reflects roughly 25‑40 % of retail for natural diamonds and 5‑12 % for lab‑grown stones.</p>\n<h2>How to Get a Diamond Estimate</h2>\n<ol><li>Open <b>/value.html</b> and choose “Diamond.”</li><li>Enter carat weight, cut, color, clarity, and any GIA report number you have.</li><li>Click <b>Calculate</b>.</li><li>The tool shows an estimated resale value based on CaratBase’s price model.</li></ol>\n<h2>What the Tool Provides</h2>\n<ul><li>Free access to all calculators; no account is required.</li><li>Estimates derived from a price model, not a licensed appraisal.</li><li>Ability to save results locally on your device via <b>/vault.html</b>.</li><li>Links to <b>/compare.html</b> so you can see how your diamond stacks up against others.</li><li>Reference material: 250 + pages, 37 ring sizes in 5 systems, and information on 21 gem types.</li></ul>\n<h2>FAQ</h2>\n<p><b>Is the estimate an official appraisal?</b> No. It is a model‑based estimate, not a licensed appraisal.</p>\n<p><b>Can I buy or sell my diamond through CaratBase?</b> No. CaratBase only provides value estimates; it does not buy or sell jewelry.</p>\n<p><b>Do I need to create an account to use the calculators?</b> No. All tools are free and work without an account.</p>\n<h2>Next Step</h2>\n<p>Go to the <b>Diamond Value Calculator</b> at https://caratbase.com/value.html and start your estimate today.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the estimate an official appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It is a model‑based estimate, not a licensed appraisal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I buy or sell my diamond through CaratBase?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. CaratBase only provides value estimates; it does not buy or sell jewelry."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to create an account to use the calculators?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All tools are free and work without an account."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "how much is my diamond worth"
+ ],
+ "updated": "2026-12-20",
+ "draft_id": "d5dd05a254",
+ "source": "seo"
+}
