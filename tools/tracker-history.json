@@ -1009,5 +1009,65 @@
     "adsense_id": null
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "sites": {
+   "goldpricez": {
+    "kb": 312,
+    "words": 8482,
+    "inputs": 27,
+    "signals": [
+     "adsense",
+     "canvas",
+     "schema"
+    ],
+    "adsense_id": "3313040605164482"
+   },
+   "meltvalue": {
+    "kb": 208,
+    "words": 3114,
+    "inputs": 7,
+    "signals": [
+     "adsense",
+     "schema"
+    ],
+    "adsense_id": "6986019159572559"
+   },
+   "goldtoolkit": {
+    "kb": 148,
+    "words": 4684,
+    "inputs": 2,
+    "signals": [
+     "schema"
+    ],
+    "adsense_id": null
+   },
+   "ringsizes.biz": {
+    "kb": 12,
+    "words": 675,
+    "inputs": 0,
+    "signals": [
+     "adsense"
+    ],
+    "adsense_id": "2489774504100527"
+   },
+   "ringsize.org": {
+    "kb": 0,
+    "words": 0,
+    "inputs": 0,
+    "signals": [],
+    "adsense_id": null
+   },
+   "omnicalculator": {
+    "kb": 825,
+    "words": 1764,
+    "inputs": 0,
+    "signals": [
+     "schema"
+    ],
+    "adsense_id": null
+   }
+  }
  }
 ]
