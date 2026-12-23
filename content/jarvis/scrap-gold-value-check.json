@@ -1,0 +1,45 @@
+{
+ "path": "/scrap-gold-value-check/",
+ "title": "Scrap Gold Value Check",
+ "h1": "Scrap Gold Value Check",
+ "description": "You can quickly see how much your scrap gold is worth with our free, no‑account calculator. Just enter the weight and metal type, and we give you an",
+ "html": "<h1>Scrap Gold Value Check</h1>\n<p>You can quickly see how much your scrap gold is worth with our free, no‑account calculator. Just enter the weight and metal type, and we give you an instant estimate.</p>\n<h2>How it works for a quick scrap check</h2>\n<ol><li>Go to the <b>Scrap Gold Calculator</b> page.</li><li>Select the metal (gold, silver, platinum, etc.) and enter the weight in grams.</li><li>Click *Calculate* and you’ll see the current market value in USD.</li><li>If you want to sell, the page shows the typical resale range: 25‑40 % of retail for natural gold and 5‑12 % for lab‑grown.</li><li>Save the result to your device with the <b>My Vault</b> feature for later reference.</li></ol>\n<h2>What you get</h2>\n<ul><li><b>$0</b> for the calculator – no hidden fees.</li><li>Immediate, up‑to‑date market prices from our price model.</li><li>A clear resale range for natural and lab‑grown gold.</li><li>250+ reference pages for deeper research if needed.</li><li>No account required; everything stays on your device.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> How accurate is the value shown? <b>Answer:</b> The calculator uses a current price model based on market data. It is not an official appraisal but gives a reliable estimate for quick decisions.</p>\n<p><b>Question?</b> Can I sell my gold directly through CaratBase? <b>Answer:</b> No. We provide the value estimate only; we do not buy or sell jewelry.</p>\n<p><b>Question?</b> Does the calculator work for other metals? <b>Answer:</b> Yes. You can check gold, silver, platinum, and more by selecting the metal type on the page.</p>\n<p>Ready to find out what your scrap gold is worth? <a href=\"https://caratbase.com/scrap-gold-calculator.html\">Check your scrap gold value now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "How accurate is the value shown?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** The calculator uses a current price model based on market data. It is not an official appraisal but gives a reliable estimate for quick decisions.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Can I sell my gold directly through CaratBase?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** No. We provide the value estimate only; we do not buy or sell jewelry.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Does the calculator work for other metals?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "scrap gold value check"
+ ],
+ "updated": "2026-12-23",
+ "draft_id": "d51bbfa0c3",
+ "source": "seo"
+}
