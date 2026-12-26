@@ -1,0 +1,45 @@
+{
+ "path": "/ring-size-conversion-tool/",
+ "title": "Ring Size Conversion Tool",
+ "h1": "Ring Size Conversion Tool",
+ "description": "Yes, CaratBase provides a free online ring‑size conversion tool. Choose your measurement system, enter the size, and see the equivalent sizes instantly—no",
+ "html": "<h1>Ring Size Conversion Tool</h1>\n<p>Yes, CaratBase provides a free online ring‑size conversion tool. Choose your measurement system, enter the size, and see the equivalent sizes instantly—no account required.</p>\n<h2>How it works for you</h2>\n<ol><li>Open the Ring Size page.</li><li>Select the current sizing system (U.S., UK, European, etc.).</li><li>Type the size you have.</li><li>The tool displays the matching sizes in the other four systems.</li></ol>\n<p>You can also view the full chart of 37 ring sizes across 5 systems on the same page.</p>\n<h2>What you get / cost / limits</h2>\n<ul><li>The conversion tool is completely free.</li><li>It is part of CaratBase’s suite of 250+ reference pages, which also includes calculators for diamonds, gold, gemstones, and more.</li><li>Results are based on CaratBase’s price model; the tool does not appraise, buy, or sell jewelry.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to create an account to use the conversion tool?</b> No. All calculators on CaratBase, including the ring‑size converter, work without signing in.</p>\n<p><b>Can I save my conversions for later?</b> You can use the “My Vault” feature to store results locally on your device, but it is optional.</p>\n<p><b>Is the conversion accurate for all ring‑size standards?</b> The tool covers 37 sizes in five major systems, providing the standard industry equivalents.</p>\n<p><a href=\"/ring-size.html\">Try the Ring Size Conversion Tool now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to create an account to use the conversion tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All calculators on CaratBase, including the ring‑size converter, work without signing in."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I save my conversions for later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can use the “My Vault” feature to store results locally on your device, but it is optional."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the conversion accurate for all ring‑size standards?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The tool covers 37 sizes in five major systems, providing the standard industry equivalents."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "ring size conversion tool"
+ ],
+ "updated": "2026-12-26",
+ "draft_id": "df569dbc6a",
+ "source": "seo"
+}
