@@ -1,0 +1,45 @@
+{
+ "path": "/class-ring-valuation-tool/",
+ "title": "Class Ring Valuation Tool",
+ "h1": "Class Ring Valuation Tool",
+ "description": "Yes, this is the free calculator that tells you the estimated resale value of a class ring. Enter the ring’s details and get a quick number based on",
+ "html": "<h1>Class Ring Valuation Tool</h1>\n<p>Yes, this is the free calculator that tells you the estimated resale value of a class ring. Enter the ring’s details and get a quick number based on current metal and gemstone prices.</p>\n<h2>How it works for a high‑school class ring</h2>\n<ol><li>Open the <b>Class Ring Value Calculator</b> page.</li><li>Select the metal type (gold, silver, platinum) and enter the weight in grams.</li><li>Choose any gemstones or diamonds and specify their carat weight.</li><li>Click <b>Calculate</b> – the tool uses CaratBase’s price model to show a resale estimate.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>The calculator is completely free; no account or payment is required.</li><li>Results are based on current gold, silver, platinum and gemstone market prices.</li><li>The tool does <b>not</b> buy or sell jewelry and is not a licensed appraisal.</li><li>All calculations are performed locally in your browser; the data is saved only on your device in <b>My Vault</b> if you choose to keep a record.</li></ul>\n<h2>FAQ</h2>\n<p><b>How accurate is the value?</b> The estimate reflects typical resale percentages (25‑40 % for natural diamonds, 5‑12 % for lab‑grown) applied to current metal and gemstone prices. It is a guide, not a formal appraisal.</p>\n<p><b>Do I need to create an account to use the calculator?</b> No. The tool works without signing up and does not store your information on CaratBase’s servers.</p>\n<p><b>Can I embed this calculator on my own site?</b> Yes. A free widget version is available with a “Powered by CaratBase” line. For a clean embed without attribution, the paid Widget Pro option is $12 per month per domain.</p>\n<p><a href=\"/class-ring-value-calculator.html\">Start your class ring valuation now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How accurate is the value?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The estimate reflects typical resale percentages (25‑40 % for natural diamonds, 5‑12 % for lab‑grown) applied to current metal and gemstone prices. It is a guide, not a formal appraisal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to create an account to use the calculator?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The tool works without signing up and does not store your information on CaratBase’s servers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I embed this calculator on my own site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A free widget version is available with a “Powered by CaratBase” line. For a clean embed without attribution, the paid Widget Pro option is $12 per month per domain."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "class ring valuation tool"
+ ],
+ "updated": "2026-12-26",
+ "draft_id": "d7fd2bbf45",
+ "source": "seo"
+}
