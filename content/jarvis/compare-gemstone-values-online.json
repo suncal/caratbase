@@ -1,0 +1,45 @@
+{
+ "path": "/compare-gemstone-values-online/",
+ "title": "Compare gemstone values online",
+ "h1": "Compare gemstone values online",
+ "description": "Yes. CaratBase lets you compare the market value of any gemstone instantly, for free and without creating an account. Just pick the stones, enter weight",
+ "html": "<h1>Compare gemstone values online</h1>\n<p>Yes. CaratBase lets you compare the market value of any gemstone instantly, for free and without creating an account. Just pick the stones, enter weight and quality, and see side‑by‑side values.</p>\n<h2>How it works for a quick gemstone comparison</h2>\n<ol><li>Open the <b>Compare Gemstones</b> tool at <b>/compare.html</b>.</li><li>Choose each gemstone from the list of <b>21 gem types</b>.</li><li>Enter the carat weight and any known grading details (color, clarity, cut).</li><li>The calculator pulls current market prices from CaratBase’s price model and shows each stone’s estimated resale value.</li><li>Review the results and decide which stone fits your budget or resale goal.</li></ol>\n<h2>What you get and any limits</h2>\n<ul><li>All calculations are <b>free</b>; no account or payment is required.</li><li>Values are based on CaratBase’s internal price model, not a licensed appraisal.</li><li>The tool covers natural and lab‑grown stones; resale estimates for natural gems follow the <b>25‑40 %</b> of retail range, while lab‑grown follow <b>5‑12 %</b>.</li><li>You can save your comparison locally using <b>My Vault</b> on your device, but CaratBase does not buy or sell jewelry.</li></ul>\n<h2>FAQ</h2>\n<p><b>How accurate are the values?</b> Values are estimates derived from CaratBase’s price model and reflect typical resale percentages. They are not official appraisals.</p>\n<p><b>Can I use the tool on a mobile device?</b> Yes. The calculator works in any browser, and saved comparisons stay on your device via My Vault.</p>\n<p><b>Is there any hidden cost for using the comparison feature?</b> No. The compare tool is completely free. Paid options like <b>Widget Pro</b> ($12 / month per domain) apply only to website owners who embed the widget.</p>\n<p><a href=\"/compare.html\">Start comparing gemstone values now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How accurate are the values?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Values are estimates derived from CaratBase’s price model and reflect typical resale percentages. They are not official appraisals."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the tool on a mobile device?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The calculator works in any browser, and saved comparisons stay on your device via My Vault."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there any hidden cost for using the comparison feature?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The compare tool is completely free. Paid options like **Widget Pro** ($12 / month per domain) apply only to website owners who embed the widget."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "compare gemstone values online"
+ ],
+ "updated": "2026-12-26",
+ "draft_id": "dfa5c3f1a8",
+ "source": "seo"
+}
