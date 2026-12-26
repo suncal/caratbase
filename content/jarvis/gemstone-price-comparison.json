@@ -1,0 +1,45 @@
+{
+ "path": "/gemstone-price-comparison/",
+ "title": "Gemstone Price Comparison",
+ "h1": "Gemstone Price Comparison",
+ "description": "Yes, CaratBase lets you compare prices for 21 gemstone types instantly. No account, no cost—just enter the stone and see current market values.",
+ "html": "<h1>Gemstone Price Comparison</h1>\n<p>Yes, CaratBase lets you compare prices for 21 gemstone types instantly. No account, no cost—just enter the stone and see current market values.</p>\n<h2>How to compare gemstone prices on CaratBase</h2>\n<ol><li>Open the <b>Gemstone Price Comparison</b> tool.</li><li>Select the gemstone you own or are interested in from the dropdown list.</li><li>Enter the carat weight, cut, and any clarity details you have.</li><li>Click <b>Calculate</b> to see the estimated resale value based on our price model.</li></ol>\n<p>The result shows a range that reflects typical resale percentages (natural stones 25‑40% of retail, lab‑grown 5‑12%). You can repeat the steps for any of the 21 gem types.</p>\n<h2>What you get and any limits</h2>\n<ul><li>Free access to the calculator; no sign‑up required.</li><li>Prices derived from CaratBase’s proprietary model, not a licensed appraisal.</li><li>Values are for reference only; CaratBase does not buy or sell jewelry.</li><li>You can save results locally with <b>My Vault</b> on your device, but the data never leaves your browser.</li></ul>\n<h2>FAQ</h2>\n<p><b>How accurate are the price ranges?</b> They reflect typical resale percentages for natural (25‑40%) and lab‑grown (5‑12%) gemstones and are updated with current market data.</p>\n<p><b>Can I use the calculator for multiple gemstones at once?</b> Each calculation is for a single gemstone. Use the tool repeatedly for different stones.</p>\n<p><b>Is there any cost for using the gemstone comparison tool?</b> No. The calculator is completely free and requires no account.</p>\n<p><a href=\"/gemstone.html\">Start your gemstone price comparison now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How accurate are the price ranges?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They reflect typical resale percentages for natural (25‑40%) and lab‑grown (5‑12%) gemstones and are updated with current market data."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the calculator for multiple gemstones at once?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each calculation is for a single gemstone. Use the tool repeatedly for different stones."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there any cost for using the gemstone comparison tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The calculator is completely free and requires no account."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "gemstone price comparison"
+ ],
+ "updated": "2026-12-26",
+ "draft_id": "dc1616265b",
+ "source": "seo"
+}
