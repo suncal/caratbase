@@ -1,0 +1,45 @@
+{
+ "path": "/jewelry-price-calculator-free/",
+ "title": "Jewelry Price Calculator Free",
+ "h1": "Jewelry Price Calculator Free",
+ "description": "You can instantly estimate the value of any diamond, gold, or jewelry item—no account, no cost. Use our free tools to see how much your piece is worth or",
+ "html": "<h1>Jewelry Price Calculator Free</h1>\n<p>You can instantly estimate the value of any diamond, gold, or jewelry item—no account, no cost. Use our free tools to see how much your piece is worth or how much you could get if you sell it.</p>\n<h2>How it works for a used engagement ring</h2>\n<ol><li>Visit <b>/value.html</b> and enter the ring’s carat, cut, color, and clarity.</li><li>Add the metal type and weight.</li><li>Click “Calculate” and see the estimated resale value in real time.</li><li>Compare the result with a lab‑grown or natural diamond using <b>/lab-vs-natural.html</b>.</li><li>Save the calculation to your device with <b>/vault.html</b> for future reference.</li></ol>\n<h2>What you get / what it costs / limits</h2>\n<ul><li>Free access to all calculators.</li><li>No account required; everything is stored locally on your device.</li><li>250+ reference pages and 21 gem types for detailed comparisons.</li><li>37 ring sizes across 5 sizing systems.</li><li>Resale estimates: natural diamonds 25‑40 % of retail, lab‑grown 5‑12 %.</li><li>Widgets (ring sizer, diamond size chart, gold calculator) are free with a “Powered by CaratBase” line.</li><li>Widget Pro: $12 /month per domain—no attribution, custom call‑to‑action, inquiries go directly to you.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> *Can I trust the resale estimates?* Answer: The figures come from a price model. They are not a licensed appraisal but give a realistic range.</p>\n<p><b>Question?</b> *Do I need to sign up?* Answer: No. All tools are free and require no account.</p>\n<p><b>Question?</b> *What about custom jewelry?* Answer: Use <b>/compare.html</b> to see how your piece stacks against similar items in our database.</p>\n<p>Ready to see how much your jewelry is worth? <a href=\"https://caratbase.com/value.html\">Start calculating now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Can I trust the resale estimates?* Answer: The figures come from a price model. They are not a licensed appraisal but give a realistic range."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Do I need to sign up?* Answer: No. All tools are free and require no account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*What about custom jewelry?* Answer: Use **/compare.html** to see how your piece stacks against similar items in our database."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "jewelry price calculator free"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "df4e611aaf",
+ "source": "seo"
+}
