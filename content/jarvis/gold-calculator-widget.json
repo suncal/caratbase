@@ -1,0 +1,45 @@
+{
+ "path": "/gold-calculator-widget/",
+ "title": "Gold Calculator Widget",
+ "h1": "Gold Calculator Widget",
+ "description": "The Gold Calculator Widget shows current gold prices on your site. It needs no account and costs $0.",
+ "html": "<h1>Gold Calculator Widget</h1>\n<p>The Gold Calculator Widget shows current gold prices on your site. It needs no account and costs $0.</p>\n<h2>How It Works</h2>\n<ol><li>Add the widget code to any page.</li><li>Visitors enter a weight in grams or ounces.</li><li>The widget displays the price per gram or ounce and the total value.</li><li>A “Powered by CaratBase” line stays visible.</li></ol>\n<h2>Features</h2>\n<ul><li>Free, real‑time gold pricing from a price model.</li><li>No account required.</li><li>250+ reference pages and 37 ring sizes in 5 systems for related tools.</li><li>21 gem types available for other calculators.</li><li>Lightweight design that fits any site.</li></ul>\n<h2>Widget Pro</h2>\n<p>Upgrade to Widget Pro for $12 / month per domain.</p>\n<ul><li>No attribution badge.</li><li>Custom call‑to‑action button.</li><li>Inquiries go directly to you.</li></ul>\n<h2>FAQ</h2>\n<p><b>Is the price shown by the widget an official appraisal?</b> No. The widget uses a price model.</p>\n<p><b>Can I use the widget on a paid subscription site?</b> Yes. The widget works on any domain, free or paid. The free version includes the “Powered by CaratBase” line; the paid version removes it.</p>\n<p><b>Do I need to sign up to use the widget?</b> No. Just copy the code from the widget page and paste it into your site.</p>\n<h2>Next Step</h2>\n<p>Add the Gold Calculator Widget to your site today and show visitors the current gold value instantly. Visit the <a href=\"https://caratbase.com/widgets.html\">Widgets page</a> to get the code.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the price shown by the widget an official appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The widget uses a price model."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the widget on a paid subscription site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The widget works on any domain, free or paid. The free version includes the “Powered by CaratBase” line; the paid version removes it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to sign up to use the widget?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Just copy the code from the widget page and paste it into your site."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "gold calculator widget"
+ ],
+ "updated": "2026-12-30",
+ "draft_id": "ddca7e55e4",
+ "source": "seo"
+}
