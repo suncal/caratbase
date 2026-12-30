@@ -2,8 +2,8 @@
  "path": "/lab-grown-diamond-resale-value/",
  "title": "Lab Grown Diamond Resale Value",
  "h1": "Lab Grown Diamond Resale Value",
- "description": "You can find the resale value of your lab-grown diamond on this site, and use the free calculators to determine its worth. To get started, you can use the",
- "html": "<h1>Lab Grown Diamond Resale Value</h1>\n<p>You can find the resale value of your lab-grown diamond on this site, and use the free calculators to determine its worth. To get started, you can use the diamond value calculator or the gemstone calculator to find the resale value of your lab-grown diamond, which is roughly 5-12% of its retail price.</p>\n<h2>How it Works for Lab-Grown Diamonds</h2>\n<p>To find the resale value of your lab-grown diamond, you can use the diamond value calculator, which takes into account the diamond's characteristics, such as its carat weight, color, and clarity. You can also use the GIA report value calculator to get a more accurate estimate. Additionally, you can compare the resale value of lab-grown diamonds to natural diamonds, which have a resale value of roughly 25-40% of their retail price.</p>\n<h2>What You Get and What it Costs</h2>\n<p>On this site, you can access over 250 reference pages, 37 ring sizes in 5 systems, and information on 21 gem types, all for free. You can also use the widgets, such as the ring sizer and diamond size chart, for free, with a 'Powered by CaratBase' line. If you want to use the widgets without attribution, you can upgrade to Widget Pro for $12/month per domain.</p>\n<h2>FAQ</h2>\n<p><b>What is the resale value of a lab-grown diamond?</b> The resale value of a lab-grown diamond is roughly 5-12% of its retail price. <b>Can I use the calculators for free?</b> Yes, all the calculators on this site are free to use, with no account or payment required. <b>How accurate are the resale values?</b> The resale values are based on a price model and are not a licensed appraisal, but they can give you a general idea of the value of your lab-grown diamond.</p>\n<p><a href=\"/value.html\">Get started with the diamond value calculator</a></p>",
+ "description": "You can find the resale value of a lab‑grown diamond instantly. Use our free calculator to see how much you could get for your stone—no account, no cost.",
+ "html": "<h1>Lab Grown Diamond Resale Value</h1>\n<p>You can find the resale value of a lab‑grown diamond instantly. Use our free calculator to see how much you could get for your stone—no account, no cost.</p>\n<h2>How it works for a lab‑grown diamond</h2>\n<ol><li>Visit the <b>Lab‑grown Diamond Resale Value</b> page.</li><li>Enter the carat, cut, color, and clarity of your diamond.</li><li>Click *Calculate*.</li><li>The tool shows the resale range, typically <b>5‑12%</b> of retail.</li><li>Compare with a natural diamond resale range (25‑40%) if you like.</li></ol>\n<p>The calculator pulls from our price model and is updated regularly. You get the result in seconds and can copy or save it.</p>\n<h2>What you get / what it costs</h2>\n<ul><li>Free, no‑account access.</li><li>One‑time calculation per diamond.</li><li>No hidden fees or subscriptions.</li><li>The result is an estimate only; it is not an appraisal or a purchase offer.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does the percentage mean?</b> The 5‑12% figure is the typical resale range for lab‑grown diamonds, based on recent market data. It represents the price you might receive if you sell the stone to a buyer.</p>\n<p><b>Is this a guarantee of what I’ll sell for?</b> No. The calculator provides an estimate. Actual resale prices can vary depending on the buyer, condition, and market shifts.</p>\n<p><b>Can I use this tool for other gemstones?</b> Yes. Use the <b>Gemstone Calculator</b> to value other types of gems, including 21 different gem types.</p>\n<p>Ready to see how much your lab‑grown diamond could be worth? <a href=\"https://caratbase.com/lab-grown-diamond-resale-value/\">Start the calculation</a></p>",
  "ld": [
   {
    "@context": "https://schema.org",
@@ -11,10 +11,26 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "What is the resale value of a lab-grown diamond?",
+     "name": "What does the percentage mean?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The resale value of a lab-grown diamond is roughly 5-12% of its retail price. **Can I use the calculators for free?** Yes, all the calculators on this site are free to use, with no account or payment required. **How accurate are the resale values?** The resale values are based on a price model and are not a licensed appraisal, but they can give you a general idea of the value of your lab-grown diamond."
+      "text": "The 5‑12% figure is the typical resale range for lab‑grown diamonds, based on recent market data. It represents the price you might receive if you sell the stone to a buyer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this a guarantee of what I’ll sell for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The calculator provides an estimate. Actual resale prices can vary depending on the buyer, condition, and market shifts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use this tool for other gemstones?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Use the **Gemstone Calculator** to value other types of gems, including 21 different gem types."
      }
     }
    ]
@@ -23,7 +39,7 @@
  "keywords": [
   "lab grown diamond resale value"
  ],
- "updated": "2026-10-25",
+ "updated": "2026-12-30",
  "draft_id": "ddbf9d6ab1",
  "source": "seo"
 }
