@@ -1,0 +1,45 @@
+{
+ "path": "/diamond-valuation-tool/",
+ "title": "Diamond Valuation Tool",
+ "h1": "Diamond Valuation Tool",
+ "description": "Yes, this is the free diamond valuation tool you’re looking for. Enter your stone’s details and get an instant estimate based on current market data.",
+ "html": "<h1>Diamond Valuation Tool</h1>\n<p>Yes, this is the free diamond valuation tool you’re looking for. Enter your stone’s details and get an instant estimate based on current market data.</p>\n<h2>How it works for an engagement diamond</h2>\n<ol><li>Open the <b>Diamond Valuation Tool</b> page.</li><li>Enter carat weight, cut, color and clarity.</li><li>Choose whether the stone is natural or lab‑grown.</li><li>Click <b>Calculate</b> to see the estimated resale value (natural 25‑40% of retail, lab‑grown 5‑12%).</li></ol>\n<p>The result appears on the same page; you can save it locally with <b>My Vault</b> or compare it to other diamonds using the <b>Compare Diamonds</b> tool.</p>\n<h2>What you get and any limits</h2>\n<ul><li>The calculator is completely free, no account required.</li><li>Estimates are based on CaratBase’s price model; they are not a licensed appraisal and the site does not buy or sell jewelry.</li><li>You also have access to related calculators: GIA report value, gemstone pricing, gold and metal prices, scrap‑gold offer check, class‑ring value, hallmark lookup, and ring‑size conversion (37 sizes in 5 systems).</li><li>All tools are available from the main menu; widgets can be embedded elsewhere with a “Powered by CaratBase” line.</li><li>If you need a white‑label version for your own site, Widget Pro is $12 / month per domain and removes the attribution.</li></ul>\n<h2>FAQ</h2>\n<p><b>How accurate is the valuation?</b> It reflects current market trends from CaratBase’s model, but it is an estimate, not a formal appraisal.</p>\n<p><b>Can I use the tool on a mobile device?</b> Yes. All calculators work in a browser on any device; saved results stay on your device via <b>My Vault</b>.</p>\n<p><b>Do I need to sign up to compare multiple diamonds?</b> No. You can compare diamonds directly from the valuation page or visit the <b>Compare Diamonds</b> page without creating an account.</p>\n<p><a href=\"/value.html\">Start your diamond valuation now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How accurate is the valuation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It reflects current market trends from CaratBase’s model, but it is an estimate, not a formal appraisal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the tool on a mobile device?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All calculators work in a browser on any device; saved results stay on your device via **My Vault**."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to sign up to compare multiple diamonds?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You can compare diamonds directly from the valuation page or visit the **Compare Diamonds** page without creating an account."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "diamond valuation tool"
+ ],
+ "updated": "2026-12-30",
+ "draft_id": "d7362916c8",
+ "source": "seo"
+}
